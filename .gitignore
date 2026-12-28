@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets & environment variables
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+auth.json
+
+# Competition datasets & generated outputs (excluded from public repo)
+dataset/
+data/
+output.csv
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Local media artifact overrides (may contain dataset-derived values)
+media_artifacts.json
+config/media_artifacts.json
+custom_cases.json
+
+# Agent session logs & transcripts (must not be published publicly)
+log.txt
+agent-trace/
+agent-trace.zip
+AGENTS.md
+CLAUDE.md
+agent_trace_instructions.md
+
+# Scratch / temporary files
+scratch/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE / editor state
+.vscode/
+.idea/
+*.swp
+*.swo

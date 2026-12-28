@@ -1,0 +1,3 @@
+# No third-party runtime dependencies required.
+# This project uses only the Python 3.10+ standard library:
+# argparse, collections, csv, datetime, json, os, re, shutil, sqlite3, sys, time, unittest

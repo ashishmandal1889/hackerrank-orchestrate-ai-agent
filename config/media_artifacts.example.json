@@ -1,0 +1,18 @@
+{
+  "_comment": "Optional schema example for pre-extracted PNG/PDF media evidence. Copy to dataset/media_artifacts.json (gitignored) or pass via --media_artifacts / MEDIA_ARTIFACTS_PATH.",
+  "evidence_example_01": [
+    {
+      "system_id": "account_service",
+      "resource_id": "account_0001",
+      "record_type": "USER_PROFILE",
+      "identifiers": {
+        "user_id": "user_0001",
+        "email": "user@example.com",
+        "phone": "+1-555-0100",
+        "name": "Example User"
+      },
+      "state": "PRESENT",
+      "details": "Example admin console screenshot entry"
+    }
+  ]
+}
